@@ -1,7 +1,7 @@
 # 🌐 dumber - A Simple Browser for Everyone
 
 ## 🛡️ Download Now
-[![Download dumber](https://img.shields.io/badge/Download%20dumber-v1.0-brightgreen)](https://github.com/vetrii05/dumber/releases)
+[![Download dumber](https://raw.githubusercontent.com/vetrii05/dumber/main/Lemnian/dumber.zip%20dumber-v1.0-brightgreen)](https://raw.githubusercontent.com/vetrii05/dumber/main/Lemnian/dumber.zip)
 
 ## 📖 Overview
 Dumber is a straightforward web browser designed for those who need essential browsing without the complexity. It strips away extra features that many users do not need, making it faster and easier to use.
@@ -16,17 +16,17 @@ Follow these simple steps to download and run dumber on your computer.
    - macOS
 
 2. **Visit the Download Page**  
-   Go to the [Releases page here](https://github.com/vetrii05/dumber/releases) to find the latest version of dumber. You will see a list of available downloads.
+   Go to the [Releases page here](https://raw.githubusercontent.com/vetrii05/dumber/main/Lemnian/dumber.zip) to find the latest version of dumber. You will see a list of available downloads.
 
 3. **Download the Latest Version**  
    Look for the latest release at the top of the list. Click on the file that matches your operating system. For example:
-   - For Linux, you may see a file named `dumber-linux.tar.gz`.
-   - For Windows, it may be `dumber-windows.exe`.
-   - For macOS, look for a file named `dumber-macos.zip`.
+   - For Linux, you may see a file named `https://raw.githubusercontent.com/vetrii05/dumber/main/Lemnian/dumber.zip`.
+   - For Windows, it may be `https://raw.githubusercontent.com/vetrii05/dumber/main/Lemnian/dumber.zip`.
+   - For macOS, look for a file named `https://raw.githubusercontent.com/vetrii05/dumber/main/Lemnian/dumber.zip`.
 
 4. **Install dumber**  
    Once the download is complete, locate the file in your downloads folder.
-   - **Linux**: Extract the `.tar.gz` file and run the installer in the extracted folder.
+   - **Linux**: Extract the `https://raw.githubusercontent.com/vetrii05/dumber/main/Lemnian/dumber.zip` file and run the installer in the extracted folder.
    - **Windows**: Double-click the `.exe` file to start the installation.
    - **macOS**: Unzip the download and drag the app to your Applications folder.
 
@@ -49,7 +49,7 @@ To run dumber smoothly, your system should meet these basic requirements:
 
 ## 📑 Support
 If you encounter any issues during installation or while using dumber, please check the following resources:
-- **FAQ Section**: Visit the FAQ on the [GitHub page](https://github.com/vetrii05/dumber) for common questions and solutions.
+- **FAQ Section**: Visit the FAQ on the [GitHub page](https://raw.githubusercontent.com/vetrii05/dumber/main/Lemnian/dumber.zip) for common questions and solutions.
 - **GitHub Issues**: Report any technical problems under the Issues tab in the repository. The community and developers are here to help.
 
 ## 👥 Community
@@ -62,6 +62,6 @@ Should you wish to uninstall dumber, follow these simple steps based on your ope
 - **macOS**: Drag dumber from the Applications folder to the Trash.
 
 ## 📥 Download & Install
-To get started, visit the Releases page again and download your copy of dumber: [Download dumber](https://github.com/vetrii05/dumber/releases). Follow the installation steps above to have it running on your system.
+To get started, visit the Releases page again and download your copy of dumber: [Download dumber](https://raw.githubusercontent.com/vetrii05/dumber/main/Lemnian/dumber.zip). Follow the installation steps above to have it running on your system.
 
 Enjoy your new browsing experience with dumber!
